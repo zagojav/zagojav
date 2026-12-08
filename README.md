@@ -17,10 +17,17 @@
 
 <br /><br />
 
+<a href="https://estudos.zagolabs.com.br"><img src="./assets/destaque-estudos-mack.svg" width="100%" alt="Estudos Mack, projeto em destaque" /></a>
+
+[![Acessar](https://img.shields.io/badge/Acessar_estudos.zagolabs.com.br-050807?style=for-the-badge&logo=googlechrome&logoColor=D29922&labelColor=050807)](https://estudos.zagolabs.com.br)
+[![Repositório](https://img.shields.io/badge/Repositório-050807?style=for-the-badge&logo=github&logoColor=D29922&labelColor=050807)](https://github.com/zagojav/ponteiro)
+
+<br />
+
 <a href="https://github.com/zagojav/americanativa"><img src="./assets/projeto-america-nativa.svg" width="49%" alt="América Nativa" /></a>
-<a href="https://github.com/zagojav/adega-cabronis"><img src="./assets/projeto-adega-cabronis.svg" width="49%" alt="Adega Cabronis" /></a>
+<a href="https://zagojav.github.io/lifeline/"><img src="./assets/projeto-lifeline.svg" width="49%" alt="Lifeline" /></a>
+<a href="https://github.com/zagojav/Nina_AssistenteIA"><img src="./assets/projeto-nina.svg" width="49%" alt="Nina" /></a>
 <a href="https://github.com/zagojav/finintell"><img src="./assets/projeto-finintell.svg" width="49%" alt="Finintell" /></a>
-<a href="https://github.com/zagojav/ZcodeShopping"><img src="./assets/projeto-zcodeshopping.svg" width="49%" alt="ZCodeShopping" /></a>
 
 <br /><br />
 
