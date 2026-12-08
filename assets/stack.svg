@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="236" viewBox="0 0 900 236" role="img" aria-label="Tecnologias que Guilherme Zago usa e estuda"><rect width="900" height="236" rx="10" fill="#0A0F0C" stroke="#173F26" stroke-width="1.5"/><text x="30" y="36" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="12" fill="#3FB950" letter-spacing="2">// EM PRODUÇÃO</text>
+  <g opacity="0"><animate attributeName="opacity" to="1" begin="0.00s" dur=".3s" fill="freeze"/>
+    <rect x="30" y="52" width="86.8" height="32" rx="4" fill="#050807" stroke="#238636"/>
+    <rect x="30" y="52" width="3" height="32" fill="#3FB950"/>
+    <text x="45" y="73" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="14" fill="#F0F6FC">Next.js</text>
+  </g>
+  <g opacity="0"><animate attributeName="opacity" to="1" begin="0.08s" dur=".3s" fill="freeze"/>
+    <rect x="126.8" y="52" width="70" height="32" rx="4" fill="#050807" stroke="#238636"/>
+    <rect x="126.8" y="52" width="3" height="32" fill="#3FB950"/>
+    <text x="141.8" y="73" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="14" fill="#F0F6FC">React</text>
+  </g>
+  <g opacity="0"><animate attributeName="opacity" to="1" begin="0.16s" dur=".3s" fill="freeze"/>
+    <rect x="206.8" y="52" width="112" height="32" rx="4" fill="#050807" stroke="#238636"/>
+    <rect x="206.8" y="52" width="3" height="32" fill="#3FB950"/>
+    <text x="221.8" y="73" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="14" fill="#F0F6FC">TypeScript</text>
+  </g>
+  <g opacity="0"><animate attributeName="opacity" to="1" begin="0.24s" dur=".3s" fill="freeze"/>
+    <rect x="328.8" y="52" width="86.8" height="32" rx="4" fill="#050807" stroke="#238636"/>
+    <rect x="328.8" y="52" width="3" height="32" fill="#3FB950"/>
+    <text x="343.8" y="73" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="14" fill="#F0F6FC">Node.js</text>
+  </g>
+  <g opacity="0"><animate attributeName="opacity" to="1" begin="0.32s" dur=".3s" fill="freeze"/>
+    <rect x="425.6" y="52" width="95.2" height="32" rx="4" fill="#050807" stroke="#238636"/>
+    <rect x="425.6" y="52" width="3" height="32" fill="#3FB950"/>
+    <text x="440.6" y="73" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="14" fill="#F0F6FC">Firebase</text>
+  </g>
+  <g opacity="0"><animate attributeName="opacity" to="1" begin="0.40s" dur=".3s" fill="freeze"/>
+    <rect x="530.8000000000001" y="52" width="95.2" height="32" rx="4" fill="#050807" stroke="#238636"/>
+    <rect x="530.8000000000001" y="52" width="3" height="32" fill="#3FB950"/>
+    <text x="545.8000000000001" y="73" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="14" fill="#F0F6FC">Supabase</text>
+  </g>
+  <g opacity="0"><animate attributeName="opacity" to="1" begin="0.48s" dur=".3s" fill="freeze"/>
+    <rect x="636.0000000000001" y="52" width="95.2" height="32" rx="4" fill="#050807" stroke="#238636"/>
+    <rect x="636.0000000000001" y="52" width="3" height="32" fill="#3FB950"/>
+    <text x="651.0000000000001" y="73" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="14" fill="#F0F6FC">Tailwind</text>
+  </g>
+  <g opacity="0"><animate attributeName="opacity" to="1" begin="0.56s" dur=".3s" fill="freeze"/>
+    <rect x="741.2000000000002" y="52" width="78.4" height="32" rx="4" fill="#050807" stroke="#238636"/>
+    <rect x="741.2000000000002" y="52" width="3" height="32" fill="#3FB950"/>
+    <text x="756.2000000000002" y="73" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="14" fill="#F0F6FC">Vercel</text>
+  </g>
+  <g opacity="0"><animate attributeName="opacity" to="1" begin="0.64s" dur=".3s" fill="freeze"/>
+    <rect x="30" y="94" width="53.2" height="32" rx="4" fill="#050807" stroke="#238636"/>
+    <rect x="30" y="94" width="3" height="32" fill="#3FB950"/>
+    <text x="45" y="115" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="14" fill="#F0F6FC">Git</text>
+  </g><text x="30" y="162" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="12" fill="#D29922" letter-spacing="2">// EM ESTUDO</text>
+  <g opacity="0"><animate attributeName="opacity" to="1" begin="0.72s" dur=".3s" fill="freeze"/>
+    <rect x="30" y="178" width="78.4" height="32" rx="4" fill="#050807" stroke="#5A4410"/>
+    <rect x="30" y="178" width="3" height="32" fill="#D29922"/>
+    <text x="45" y="199" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="14" fill="#F0F6FC">Docker</text>
+  </g>
+  <g opacity="0"><animate attributeName="opacity" to="1" begin="0.80s" dur=".3s" fill="freeze"/>
+    <rect x="118.4" y="178" width="70" height="32" rx="4" fill="#050807" stroke="#5A4410"/>
+    <rect x="118.4" y="178" width="3" height="32" fill="#D29922"/>
+    <text x="133.4" y="199" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="14" fill="#F0F6FC">Linux</text>
+  </g>
+  <g opacity="0"><animate attributeName="opacity" to="1" begin="0.88s" dur=".3s" fill="freeze"/>
+    <rect x="198.4" y="178" width="145.6" height="32" rx="4" fill="#050807" stroke="#5A4410"/>
+    <rect x="198.4" y="178" width="3" height="32" fill="#D29922"/>
+    <text x="213.4" y="199" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="14" fill="#F0F6FC">GitHub Actions</text>
+  </g>
+  <g opacity="0"><animate attributeName="opacity" to="1" begin="0.96s" dur=".3s" fill="freeze"/>
+    <rect x="354" y="178" width="36.4" height="32" rx="4" fill="#050807" stroke="#5A4410"/>
+    <rect x="354" y="178" width="3" height="32" fill="#D29922"/>
+    <text x="369" y="199" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="14" fill="#F0F6FC">C</text>
+  </g></svg>

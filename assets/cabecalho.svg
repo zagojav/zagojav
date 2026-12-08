@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="GUILHERME ZAGO, CIÊNCIA DA COMPUTAÇÃO  ·  SUSTENTAÇÃO N2  ·  DEVOPS &amp; CYBERSECURITY">
+  <style>
+    .pisca{animation:p 1.2s steps(1) infinite}
+    @keyframes p{50%{opacity:0}}
+    .varre{animation:v 6s linear infinite}
+    @keyframes v{0%{transform:translateY(-20px)}100%{transform:translateY(340px)}}
+    .surge{opacity:0;animation:s .8s ease-out forwards}
+    @keyframes s{to{opacity:1}}
+    .linha{stroke-dasharray:700;stroke-dashoffset:700;animation:d 1.6s .6s ease-out forwards}
+    @keyframes d{to{stroke-dashoffset:0}}
+  </style>
+  
+  <defs>
+    <pattern id="cabp" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M30 0H0V30" fill="none" stroke="#173F26" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="cabr" cx="50%" cy="50%" r="80%">
+      <stop offset="0%" stop-color="#fff" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#fff" stop-opacity="0"/>
+    </radialGradient>
+    <mask id="cabm"><rect width="1200" height="320" fill="url(#cabr)"/></mask>
+  </defs>
+  <rect width="1200" height="320" rx="10" fill="#050807"/>
+  <rect width="1200" height="320" fill="url(#cabp)" mask="url(#cabm)"/>
+  
+  <path d="M14 40V14H40" stroke="#3FB950" stroke-width="2" fill="none"/>
+  <path d="M1160 14H1186V40" stroke="#3FB950" stroke-width="2" fill="none"/>
+  <path d="M14 280V306H40" stroke="#3FB950" stroke-width="2" fill="none"/>
+  <path d="M1160 306H1186V280" stroke="#3FB950" stroke-width="2" fill="none"/>
+  <text x="44" y="52" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="13" fill="#7D8590" letter-spacing="2">SYS://ZAGOJAV</text>
+  <text x="44" y="72" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="13" fill="#7D8590" letter-spacing="2">BARUERI, SP  23.51°S  46.87°W</text>
+  <circle class="pisca" cx="1030" cy="48" r="5" fill="#3FB950"/>
+  <text x="1044" y="53" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="13" fill="#3FB950" letter-spacing="2">ONLINE</text>
+  <text x="1156" y="72" text-anchor="end" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="13" fill="#7D8590" letter-spacing="2">BUILD 2026-12-08</text>
+  <text class="surge" x="600" y="172" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-weight="700" font-size="78" fill="#F0F6FC" letter-spacing="10">GUILHERME ZAGO</text>
+  <line class="linha" x1="250" y1="200" x2="950" y2="200" stroke="#3FB950" stroke-width="2"/>
+  <text class="surge" style="animation-delay:1.2s" x="600" y="238" text-anchor="middle" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="17" fill="#3FB950" letter-spacing="3">CIÊNCIA DA COMPUTAÇÃO  ·  SUSTENTAÇÃO N2  ·  DEVOPS &amp; CYBERSECURITY</text>
+  <text x="44" y="284" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="12" fill="#238636" letter-spacing="2">GITHUB.COM/ZAGOJAV</text>
+  <text x="1156" y="284" text-anchor="end" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="12" fill="#238636" letter-spacing="2">FUSO UTC-3  ·  PT-BR / EN</text>
+  <rect class="varre" x="0" y="0" width="1200" height="2" fill="#3FB950" opacity=".18"/>
+  </svg>

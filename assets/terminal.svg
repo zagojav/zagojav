@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="364" viewBox="0 0 900 364" role="img" aria-label="Terminal com informações sobre Guilherme Zago">
+  <rect width="900" height="364" rx="10" fill="#0A0F0C" stroke="#173F26" stroke-width="1.5"/>
+  <rect width="900" height="38" rx="10" fill="#050807"/>
+  <rect y="28" width="900" height="10" fill="#050807"/>
+  <line x1="0" y1="38" x2="900" y2="38" stroke="#173F26"/>
+  <rect x="18" y="14" width="10" height="10" fill="#3FB950"/>
+  <text x="40" y="24" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="12" fill="#7D8590" letter-spacing="1">zagojav@perfil: ~</text>
+  <text x="882" y="24" text-anchor="end" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="12" fill="#238636" letter-spacing="1">bash  ·  utf-8</text>
+  
+  <clipPath id="c0"><rect x="86" y="56" height="24" width="0">
+    <animate attributeName="width" from="0" to="58" begin="0.4s" dur="0.30s" fill="freeze" calcMode="discrete" values="0.0;9.7;19.3;29.0;38.7;48.3;58.0"/>
+  </rect></clipPath>
+  <text x="40" y="74" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="15" fill="#3FB950" opacity="0">zago<tspan fill="#7D8590">$</tspan>
+    <animate attributeName="opacity" to="1" begin="0.30s" dur=".01s" fill="freeze"/></text>
+  <text x="90" y="74" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="15" fill="#F0F6FC" clip-path="url(#c0)">whoami</text>
+  <text x="40" y="100" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="15" fill="#7D8590" opacity="0">guilherme zago, desenvolvedor, barueri sp
+    <animate attributeName="opacity" to="1" begin="1.00s" dur=".2s" fill="freeze"/></text>
+  <clipPath id="c2"><rect x="86" y="108" height="24" width="0">
+    <animate attributeName="width" from="0" to="148" begin="1.5s" dur="0.80s" fill="freeze" calcMode="discrete" values="0.0;9.3;18.5;27.8;37.0;46.3;55.5;64.8;74.0;83.3;92.5;101.8;111.0;120.3;129.5;138.8;148.0"/>
+  </rect></clipPath>
+  <text x="40" y="126" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="15" fill="#3FB950" opacity="0">zago<tspan fill="#7D8590">$</tspan>
+    <animate attributeName="opacity" to="1" begin="1.40s" dur=".01s" fill="freeze"/></text>
+  <text x="90" y="126" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="15" fill="#F0F6FC" clip-path="url(#c2)">cat formacao.txt</text>
+  <text x="40" y="152" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="15" fill="#7D8590" opacity="0">Ciência da Computação, Mackenzie Alphaville (2026 a 2029)
+    <animate attributeName="opacity" to="1" begin="2.60s" dur=".2s" fill="freeze"/></text>
+  <text x="40" y="178" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="15" fill="#7D8590" opacity="0">Técnico em ADS, ETEC Antônio Furlan
+    <animate attributeName="opacity" to="1" begin="2.75s" dur=".2s" fill="freeze"/></text>
+  <clipPath id="c5"><rect x="86" y="186" height="24" width="0">
+    <animate attributeName="width" from="0" to="148" begin="3.25s" dur="0.80s" fill="freeze" calcMode="discrete" values="0.0;9.3;18.5;27.8;37.0;46.3;55.5;64.8;74.0;83.3;92.5;101.8;111.0;120.3;129.5;138.8;148.0"/>
+  </rect></clipPath>
+  <text x="40" y="204" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="15" fill="#3FB950" opacity="0">zago<tspan fill="#7D8590">$</tspan>
+    <animate attributeName="opacity" to="1" begin="3.15s" dur=".01s" fill="freeze"/></text>
+  <text x="90" y="204" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="15" fill="#F0F6FC" clip-path="url(#c5)">cat trabalho.txt</text>
+  <text x="40" y="230" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="15" fill="#7D8590" opacity="0">Estagiário de TI, Sustentação N2 @ InterPlayers
+    <animate attributeName="opacity" to="1" begin="4.35s" dur=".2s" fill="freeze"/></text>
+  <clipPath id="c7"><rect x="86" y="238" height="24" width="0">
+    <animate attributeName="width" from="0" to="148" begin="4.85s" dur="0.80s" fill="freeze" calcMode="discrete" values="0.0;9.3;18.5;27.8;37.0;46.3;55.5;64.8;74.0;83.3;92.5;101.8;111.0;120.3;129.5;138.8;148.0"/>
+  </rect></clipPath>
+  <text x="40" y="256" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="15" fill="#3FB950" opacity="0">zago<tspan fill="#7D8590">$</tspan>
+    <animate attributeName="opacity" to="1" begin="4.75s" dur=".01s" fill="freeze"/></text>
+  <text x="90" y="256" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="15" fill="#F0F6FC" clip-path="url(#c7)">cat objetivo.txt</text>
+  <text x="40" y="282" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="15" fill="#7D8590" opacity="0">DevOps e Cybersecurity, engenharia de infraestrutura
+    <animate attributeName="opacity" to="1" begin="5.95s" dur=".2s" fill="freeze"/></text>
+  <text x="40" y="308" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="15" fill="#3FB950" opacity="0">zago<tspan fill="#7D8590">$</tspan>
+    <animate attributeName="opacity" to="1" begin="6.45s" dur=".01s" fill="freeze"/></text>
+  <rect x="90" y="293" width="9" height="18" fill="#3FB950" opacity="0">
+    <animate attributeName="opacity" values="0;1;0" keyTimes="0;.5;1" calcMode="discrete" begin="6.45s" dur="1s" repeatCount="indefinite"/></rect></svg>
