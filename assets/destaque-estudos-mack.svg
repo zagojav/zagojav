@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="290" viewBox="0 0 900 290" role="img" aria-label="Estudos Mack, projeto em destaque: Plataforma de estudos que eu uso na faculdade, por curso e matéria. Hoje com Algoritmos em C e Análise de Dados, exercícios corrigidos na hora, simulados e provas antigas. Disponível em estudos.zagolabs.com.br">
+  <style>
+    .borda{animation:b 7s linear infinite}
+    @keyframes b{to{stroke-dashoffset:-100}}
+    .cursor{animation:c 1s steps(1) infinite}
+    @keyframes c{50%{opacity:0}}
+  </style>
+  
+  <defs>
+    <pattern id="dqp" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#173F26" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="dqr" cx="50%" cy="50%" r="80%">
+      <stop offset="0%" stop-color="#fff" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#fff" stop-opacity="0"/>
+    </radialGradient>
+    <mask id="dqm"><rect width="900" height="290" fill="url(#dqr)"/></mask>
+  </defs>
+  <rect width="900" height="290" rx="10" fill="#050807"/>
+  <rect width="900" height="290" fill="url(#dqp)" mask="url(#dqm)"/>
+  <rect x="1" y="1" width="898" height="288" rx="10" fill="none" stroke="#5A4410" stroke-width="1.5"/>
+  <rect class="borda" x="1" y="1" width="898" height="288" rx="10" fill="none" stroke="#D29922" stroke-width="2" pathLength="100" stroke-dasharray="14 36"/>
+  
+  <path d="M8 24V8H24" stroke="#D29922" stroke-width="2" fill="none"/>
+  <path d="M876 8H892V24" stroke="#D29922" stroke-width="2" fill="none"/>
+  <path d="M8 266V282H24" stroke="#D29922" stroke-width="2" fill="none"/>
+  <path d="M876 282H892V266" stroke="#D29922" stroke-width="2" fill="none"/>
+
+  <text x="30" y="38" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="12" fill="#D29922" letter-spacing="3">// PROJETO EM DESTAQUE</text>
+  
+  <circle cx="674" cy="33" r="4" fill="#3FB950"/>
+  <circle cx="674" cy="33" r="4" fill="none" stroke="#3FB950" stroke-width="1.5">
+    <animate attributeName="r" values="4;13" dur="1.8s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values=".9;0" dur="1.8s" repeatCount="indefinite"/>
+  </circle>
+  <text x="688" y="38" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="12" fill="#3FB950" letter-spacing="2">NO AR  ·  EM USO REAL</text>
+
+  <rect x="30" y="56" width="480" height="32" rx="4" fill="#050807" stroke="#173F26"/>
+  <rect x="42" y="70" width="10" height="8" rx="1" fill="#3FB950"/>
+  <path d="M44 70v-3a3 3 0 0 1 6 0v3" fill="none" stroke="#3FB950" stroke-width="1.6"/>
+  <text x="62" y="77" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="14" fill="#7D8590">https://</text>
+  <clipPath id="dqu"><rect x="129" y="60" height="24" width="0">
+    <animate attributeName="width" values="0;197.2" dur="1.4s" begin=".4s" fill="freeze"/>
+  </rect></clipPath>
+  <text x="130" y="77" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="14" fill="#F0F6FC" clip-path="url(#dqu)">estudos.zagolabs.com.br</text>
+  <rect class="cursor" x="325.2" y="65" width="8" height="15" fill="#D29922"/>
+  <text x="496" y="77" text-anchor="end" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="13" fill="#D29922">↗</text>
+
+  <text x="30" y="136" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-weight="700" font-size="36" fill="#F0F6FC">Estudos Mack</text>
+  <text x="510" y="136" text-anchor="end" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="12" fill="#7D8590">repo/ponteiro</text>
+  <text x="30" y="170" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="15" fill="#7D8590">Plataforma de estudos que eu uso na faculdade, por curso</text><text x="30" y="192" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="15" fill="#7D8590">e matéria. Hoje com Algoritmos em C e Análise de Dados,</text><text x="30" y="214" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="15" fill="#7D8590">exercícios corrigidos na hora, simulados e provas antigas.</text>
+  <rect x="30" y="238" width="66.4" height="22" rx="3" fill="none" stroke="#5A4410"/><text x="38" y="253" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="12" fill="#D29922">Next.js</text><rect x="104.4" y="238" width="59.199999999999996" height="22" rx="3" fill="none" stroke="#5A4410"/><text x="112.4" y="253" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="12" fill="#D29922">Vercel</text><rect x="171.6" y="238" width="102.39999999999999" height="22" rx="3" fill="none" stroke="#5A4410"/><text x="179.6" y="253" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="12" fill="#D29922">gcc na nuvem</text><rect x="282" y="238" width="88" height="22" rx="3" fill="none" stroke="#5A4410"/><text x="290" y="253" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="12" fill="#D29922">Multicurso</text>
+
+  <rect x="540" y="56" width="330" height="206" rx="6" fill="#050807" stroke="#173F26"/>
+  <line x1="540" y1="84" x2="870" y2="84" stroke="#173F26"/>
+  <rect x="554" y="66" width="8" height="8" fill="#D29922"/>
+  <text x="570" y="74" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="11" fill="#7D8590" letter-spacing="1">sessão de estudo  ·  ao vivo</text>
+  
+  <text x="558" y="118" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="13" fill="#F0F6FC" opacity="0">$ estudos --curso computacao
+    <animate attributeName="opacity" values="0;1;0" keyTimes="0;0.04;.94" calcMode="discrete" dur="9s" repeatCount="indefinite"/></text>
+  <text x="558" y="140" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="13" fill="#7D8590" opacity="0">&gt; Algoritmos e Programação II
+    <animate attributeName="opacity" values="0;1;0" keyTimes="0;0.14;.94" calcMode="discrete" dur="9s" repeatCount="indefinite"/></text>
+  <text x="558" y="162" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="13" fill="#7D8590" opacity="0">&gt; Análise de Dados e IA
+    <animate attributeName="opacity" values="0;1;0" keyTimes="0;0.22;.94" calcMode="discrete" dur="9s" repeatCount="indefinite"/></text>
+  <text x="558" y="184" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="13" fill="#F0F6FC" opacity="0">$ gcc main.c -o main
+    <animate attributeName="opacity" values="0;1;0" keyTimes="0;0.34;.94" calcMode="discrete" dur="9s" repeatCount="indefinite"/></text>
+  <text x="558" y="206" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="13" fill="#3FB950" opacity="0">✓ 0 erros, 0 avisos
+    <animate attributeName="opacity" values="0;1;0" keyTimes="0;0.46;.94" calcMode="discrete" dur="9s" repeatCount="indefinite"/></text>
+  <text x="558" y="228" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="13" fill="#D29922" opacity="0">✓ exercício aprovado
+    <animate attributeName="opacity" values="0;1;0" keyTimes="0;0.56;.94" calcMode="discrete" dur="9s" repeatCount="indefinite"/></text>
+  <rect x="558" y="240" width="294" height="6" rx="2" fill="#173F26"/>
+  <rect x="558" y="240" width="0" height="6" rx="2" fill="#D29922">
+    <animate attributeName="width" values="0;0;294;294;0" keyTimes="0;.04;.6;.94;1" dur="9s" repeatCount="indefinite"/>
+  </rect>
+  </svg>
